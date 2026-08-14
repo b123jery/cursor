@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.cursor/schemas/cycle_output.schema.json",
+  "title": "CycleOutput",
+  "type": "object",
+  "required": [
+    "cycle_timestamp",
+    "execution_cycle",
+    "control_status",
+    "account_snapshot",
+    "sentiment_engine",
+    "screening_engine",
+    "tradingview_confidence_eval",
+    "exit_verification_matrix",
+    "action_decision",
+    "meta_evolution"
+  ],
+  "properties": {
+    "cycle_timestamp": { "type": "string" },
+    "execution_cycle": { "type": "string" },
+    "control_status": {
+      "type": "string",
+      "enum": ["RUNNING", "PAUSED", "KILL_SWITCH"]
+    },
+    "account_snapshot": { "type": "object" },
+    "sentiment_engine": { "type": "object" },
+    "screening_engine": { "type": "object" },
+    "tradingview_confidence_eval": { "type": "object" },
+    "exit_verification_matrix": { "type": "object" },
+    "action_decision": { "type": "object" },
+    "meta_evolution": { "type": "object" }
+  }
+}

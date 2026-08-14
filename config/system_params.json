@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "strategy_version": "v3.1.0",
+  "sentiment": {
+    "half_life_hours": 2.0,
+    "bullish_threshold": 0.25,
+    "bearish_threshold": -0.25,
+    "official_credibility_range": [
+      0.9,
+      1.0
+    ],
+    "kol_credibility_range": [
+      0.6,
+      0.8
+    ],
+    "social_credibility_range": [
+      0.1,
+      0.3
+    ]
+  },
+  "screening": {
+    "min_24h_volume_usdt": 50000000,
+    "atr_pct_min": 0.004,
+    "atr_pct_max": 0.08,
+    "max_candidates": 3,
+    "universe_limit": 40
+  },
+  "indicators": {
+    "active": [
+      "VWAP",
+      "Volume_Profile_POC",
+      "Supertrend",
+      "RSI_MACD"
+    ],
+    "rsi_period": 14,
+    "macd_fast": 12,
+    "macd_slow": 26,
+    "macd_signal": 9,
+    "atr_period": 14,
+    "supertrend_period": 10,
+    "supertrend_multiplier": 3.0,
+    "bb_period": 20,
+    "bb_std": 2.0,
+    "min_confidence_score": 0.62
+  },
+  "exits": {
+    "break_even_atr_multiple": 1.5,
+    "funding_hold_hours_warning": 8,
+    "extend_holding_enabled": true
+  },
+  "evolution": {
+    "last_weekly_tuning_notes": "Initial deploy of multi-factor exit matrix and paper-trading cycle runner.",
+    "last_review_utc": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "immutable": true,
+  "initial_capital_usdt": 100.0,
+  "max_single_trade_risk_pct": 0.02,
+  "hard_account_drawdown_pct": 0.05,
+  "min_net_risk_reward": 1.5,
+  "min_24h_volume_usdt": 50000000,
+  "max_open_positions": 3,
+  "max_slippage_pct": 0.0005,
+  "taker_fee_pct": 0.0004,
+  "maker_fee_pct": 0.0002,
+  "execution_mode": "PAPER",
+  "notes": "Hard risk boundaries. Meta-evolution must never mutate this file."
+}
