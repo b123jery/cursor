@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.cursor/schemas/risk_guardrails.schema.json",
+  "title": "RiskGuardrails",
+  "type": "object",
+  "required": [
+    "immutable",
+    "initial_capital_usdt",
+    "max_single_trade_risk_pct",
+    "hard_account_drawdown_pct",
+    "min_net_risk_reward",
+    "min_24h_volume_usdt",
+    "execution_mode"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "immutable": { "type": "boolean", "const": true },
+    "initial_capital_usdt": { "type": "number", "exclusiveMinimum": 0 },
+    "max_single_trade_risk_pct": { "type": "number", "minimum": 0, "maximum": 0.02 },
+    "hard_account_drawdown_pct": { "type": "number", "minimum": 0, "maximum": 0.05 },
+    "min_net_risk_reward": { "type": "number", "minimum": 1.5 },
+    "min_24h_volume_usdt": { "type": "number", "minimum": 0 },
+    "max_open_positions": { "type": "integer", "minimum": 1 },
+    "max_slippage_pct": { "type": "number", "minimum": 0 },
+    "taker_fee_pct": { "type": "number", "minimum": 0 },
+    "maker_fee_pct": { "type": "number", "minimum": 0 },
+    "execution_mode": { "type": "string", "enum": ["PAPER"] },
+    "notes": { "type": "string" }
+  }
+}

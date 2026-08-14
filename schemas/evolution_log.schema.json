@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.cursor/schemas/evolution_log.schema.json",
+  "title": "EvolutionLog",
+  "type": "object",
+  "required": ["entries"],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reviewed_at", "strategy_version", "attribution", "hypothesis"],
+        "properties": {
+          "reviewed_at": { "type": "string" },
+          "strategy_version": { "type": "string" },
+          "attribution": { "type": "object" },
+          "hypothesis": { "type": "string" },
+          "deployed_changes": { "type": "array" },
+          "deprecated_indicators": { "type": "array" }
+        }
+      }
+    }
+  }
+}

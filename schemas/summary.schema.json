@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.cursor/schemas/summary.schema.json",
+  "title": "AllTimeSummary",
+  "type": "object",
+  "required": [
+    "initial_capital_usdt",
+    "current_equity_usdt",
+    "peak_equity_usdt",
+    "max_drawdown_pct",
+    "open_positions",
+    "closed_trades"
+  ],
+  "properties": {
+    "updated_at": { "type": "string" },
+    "cycle_count": { "type": "integer" },
+    "initial_capital_usdt": { "type": "number" },
+    "current_equity_usdt": { "type": "number" },
+    "peak_equity_usdt": { "type": "number" },
+    "max_drawdown_pct": { "type": "number" },
+    "win_rate": { "type": "number" },
+    "payoff_ratio": { "type": "number" },
+    "total_friction_usdt": { "type": "number" },
+    "halted": { "type": "boolean" },
+    "open_positions": { "type": "array" },
+    "closed_trades": { "type": "array" }
+  }
+}

@@ -1,0 +1,3 @@
+# Runtime stays on the Python standard library.
+# Test extras:
+pytest>=8.0.0

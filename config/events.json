@@ -1,0 +1,12 @@
+{
+  "events": [
+    {
+      "event_description": "Bootstrap: no live news API configured; cycle uses injected inbox plus BTC 4H technical proxy.",
+      "source_type": "social",
+      "source_credibility": 0.2,
+      "impact": 0.3,
+      "sentiment_direction": 0,
+      "event_time_utc": "2026-08-14T00:00:00Z"
+    }
+  ]
+}

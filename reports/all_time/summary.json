@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-08-14T06:24:25Z",
+  "cycle_count": 1,
+  "initial_capital_usdt": 100.0,
+  "current_equity_usdt": 100.0,
+  "peak_equity_usdt": 100.0,
+  "max_drawdown_pct": 0.0,
+  "win_rate": 0.0,
+  "payoff_ratio": 0.0,
+  "total_friction_usdt": 0,
+  "halted": false,
+  "open_positions": [
+    {
+      "symbol": "BTCUSDT",
+      "direction": "LONG",
+      "entry_price": 67000.0,
+      "stop_loss_price": 65364.3626585695,
+      "take_profit_price": 70925.52961943319,
+      "quantity": 0.00119822,
+      "allocated_margin_usdt": 15.0,
+      "leverage": 5.35206607,
+      "notional_value_usdt": 80.28099107,
+      "opened_at": "2026-08-14T06:24:25Z",
+      "estimated_friction_usdt": 0.11239339,
+      "net_risk_reward_ratio": 2.29563471,
+      "trailing_stop": null,
+      "break_even_armed": false,
+      "last_exit_action": "HOLD_POSITION"
+    }
+  ],
+  "closed_trades": []
+}

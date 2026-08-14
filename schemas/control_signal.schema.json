@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.cursor/schemas/control_signal.schema.json",
+  "title": "ControlSignal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["system_status", "kill_reason", "updated_at"],
+  "properties": {
+    "system_status": {
+      "type": "string",
+      "enum": ["RUNNING", "PAUSED", "KILL_SWITCH"]
+    },
+    "kill_reason": { "type": "string" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

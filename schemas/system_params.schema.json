@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.cursor/schemas/system_params.schema.json",
+  "title": "SystemParams",
+  "type": "object",
+  "required": ["strategy_version", "sentiment", "screening", "indicators", "exits"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "strategy_version": { "type": "string" },
+    "sentiment": { "type": "object" },
+    "screening": { "type": "object" },
+    "indicators": { "type": "object" },
+    "exits": { "type": "object" },
+    "evolution": { "type": "object" }
+  }
+}
